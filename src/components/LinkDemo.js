@@ -51,14 +51,13 @@ export default function LinkDemo() {
                 .
               </p>
               <p>
-                {/* eslint-disable-next-line jsx-a11y/anchor-is-valid */}
-                <a
-                  href="#"
+                <button
+                  type="button"
                   style={styles.link}
                   onClick={() => setSelected(pair)}
                 >
                   ➜ See how your data was used and consented
-                </a>
+                </button>
               </p>
             </div>
           </div>
@@ -104,5 +103,10 @@ const styles = {
     textDecoration: "none",
     fontWeight: "bold",
     cursor: "pointer",
+    background: "none",
+    border: "none",
+    padding: 0,
+    fontFamily: "inherit",
+    fontSize: "inherit",
   },
 };

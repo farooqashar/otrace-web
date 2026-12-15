@@ -26,19 +26,15 @@ export default function AttestationModalModal({
         {consent ? (
           <>
             <hr />
-            {/* eslint-disable-next-line jsx-a11y/anchor-is-valid */}
-            <a
-              href="#"
+            <button
+              type="button"
               style={toggleLink}
-              onClick={(e) => {
-                e.preventDefault();
-                setShowConsentJson((prev) => !prev);
-              }}
+              onClick={() => setShowConsentJson((prev) => !prev)}
             >
               {showConsentJson
                 ? "Hide Consent Acceptance JSON"
                 : "Show Matching Consent Acceptance JSON"}
-            </a>
+            </button>
 
             {showConsentJson && (
               <pre style={jsonBlock}>{JSON.stringify(consent, null, 2)}</pre>
@@ -97,6 +93,11 @@ const toggleLink = {
   color: "#007bff",
   cursor: "pointer",
   textDecoration: "none",
+  background: "none",
+  border: "none",
+  padding: 0,
+  font: "inherit",
+  textAlign: "left",
 };
 
 const buttonStyle = {
