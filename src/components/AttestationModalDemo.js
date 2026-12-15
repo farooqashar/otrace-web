@@ -26,6 +26,7 @@ export default function AttestationModalModal({
         {consent ? (
           <>
             <hr />
+            {/* eslint-disable-next-line jsx-a11y/anchor-is-valid */}
             <a
               href="#"
               style={toggleLink}

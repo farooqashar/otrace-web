@@ -51,6 +51,7 @@ export default function LinkDemo() {
                 .
               </p>
               <p>
+                {/* eslint-disable-next-line jsx-a11y/anchor-is-valid */}
                 <a
                   href="#"
                   style={styles.link}
