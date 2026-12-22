@@ -23,7 +23,7 @@
     "yocto-queue": "^1.2.0"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "start": "node start.cjs",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
@@ -64,6 +64,10 @@
     "@tootallnate/once": "^2.0.1",
     "brace-expansion@^1": "^1.1.22",
     "@grpc/grpc-js": "^1.13.6",
-    "underscore": "^1.13.8"
+    "underscore": "^1.13.8",
+    "sucrase": "^3.35.1",
+    "semver@6": "^6.3.2",
+    "semver@7": "^7.8.6",
+    "webpack-dev-server": "^5.2.7"
   }
 }
