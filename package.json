@@ -68,6 +68,8 @@
     "sucrase": "^3.35.1",
     "semver@6": "^6.3.2",
     "semver@7": "^7.8.6",
-    "webpack-dev-server": "^5.2.7"
+    "webpack-dev-server": "^5.2.7",
+    "domutils": "^4.1.2",
+    "css-select": "^7.0.0"
   }
 }
