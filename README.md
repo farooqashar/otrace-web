@@ -18,13 +18,13 @@ To get started with using the different pages of the web app and going through d
 
 ### Structure
 
-There is a `public` folder with basic boiler-plate web files, such as `index.html` main page. The `src` folder has the main code for the web app.The `src/components` folder has the different React components for the web app, such as home page, conset management page, etc. The `src/firebase` folder has the `firebase.js` file that intializes and sets up a Firebase data base connection. The `auth.js` file handles the login authentication for the web app when the user tries to login. The `oktaConfig.js` file sets up the Okta application setup. The `src/utils` folder contains some utility files for various tasks. In particular, the `fides.js` file stores the data ontology and taxonomical data structures from the Fides project. The `util.js` file is the wrapper file to hold various helper functions, such as validating email. The `App.js` is the main logic point of the application with many different routing logic to allow different routes like `/introduction` to be accessible based on the role of the logged in person. The `index.js` is the very main entry point of the entire web app that simply loads the app.
+The root `index.html` is Vite's HTML entry point, and the `public` folder holds static assets. The `src` folder has the main code for the web app.The `src/components` folder has the different React components for the web app, such as home page, conset management page, etc. The `src/firebase` folder has the `firebase.js` file that intializes and sets up a Firebase data base connection. The `auth.js` file handles the login authentication for the web app when the user tries to login. The `oktaConfig.js` file sets up the Okta application setup. The `src/utils` folder contains some utility files for various tasks. In particular, the `fides.js` file stores the data ontology and taxonomical data structures from the Fides project. The `util.js` file is the wrapper file to hold various helper functions, such as validating email. The `App.js` is the main logic point of the application with many different routing logic to allow different routes like `/introduction` to be accessible based on the role of the logged in person. The `index.js` is the very main entry point of the entire web app that simply loads the app.
 
 ### Running Locally
 
-After cloning the repository, install the relevant required packages via `npm install`. After this, create a local `.env` file that has the credentials for the Firebase database. The database credentials can be acquired by emailing ipri-contact@mit.edu. After this and `cd`-ing to the project directory, run the following command and go to the `localhost` url it spins the we app on.
+With Node.js 20.19+ or 22.13+, install the dependencies with `npm ci`. Create a local `.env` file containing the existing `REACT_APP_*` settings from `src/firebase/firebase.js` and `src/oktaConfig.js`. Firebase settings can be acquired by emailing ipri-contact@mit.edu. These same variable names are used at build time on Vercel.
 
-`npm start`
+Run `npm start` and open the local URL printed by Vite (normally `http://localhost:3000`). Use `npm test` to run Vitest and `npm run build` to write a production build to `build/`.
 
 ### Contributing Open-Source
 
